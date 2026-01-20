@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>学習履歴</title>
+  <style>
+    body {
+      width: 320px;
+      font-family: sans-serif;
+      padding: 10px;
+      background-color: #f9f9f9;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 16px;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+    #history-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+    .log-item {
+      background: #fff;
+      border: 1px solid #ddd;
+      padding: 8px;
+      margin-bottom: 5px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+    .date {
+      color: #888;
+      font-size: 10px;
+      margin-bottom: 2px;
+    }
+    .result {
+      font-weight: bold;
+      margin-right: 5px;
+    }
+    .result.正解 { color: #e60000; } /* 正解は赤 */
+    .result.不正解 { color: #0000ff; } /* 不正解は青 */
+    
+    #clear-btn {
+      width: 100%;
+      padding: 8px;
+      background-color: #666;
+      color: white;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 4px;
+    }
+    #clear-btn:hover { background-color: #444; }
+  </style>
+</head>
+<body>
+  <h2>学習履歴（最新100件）</h2>
+  <ul id="history-list">
+    <li style="text-align:center; color:#888;">履歴を読み込み中...</li>
+  </ul>
+  <button id="clear-btn">履歴を削除する</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

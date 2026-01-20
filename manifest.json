@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "SG試験ドットコム 自動化/補助ツール",
+  "version": "1.0",
+  "description": "情報セキュリティマネジメント試験ドットコム（過去問道場）用の拡張機能です。",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.sg-siken.com/*",
+        "https://www.sg-siken.com/sgkakomon.php*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
